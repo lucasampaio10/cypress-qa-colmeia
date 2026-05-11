@@ -1,0 +1,21 @@
+{
+  "validUser": {
+    "email": "qa@test.com",
+    "password": "123456"
+  },
+  "invalidUser": {
+    "email": "invalido@test.com",
+    "password": "senhaerrada"
+  },
+  "wrongPassword": {
+    "email": "qa@test.com",
+    "password": "senhaerrada"
+  },
+  "bancoDados": {
+    "nomeValido": "Banco de Teste QA",
+    "nomeAtualizado": "Banco Atualizado QA",
+    "nomeEspecial": "Banco #Especial @123!",
+    "nomeLongo": "Este é um nome de banco de dados muito longo para testar o limite de caracteres aceitos pelo sistema",
+    "nomeVazio": ""
+  }
+}
